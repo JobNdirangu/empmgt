@@ -89,10 +89,10 @@ WSGI_APPLICATION = 'empmgt.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'employeedb',
-        'HOST':'localhost',
-        'USER':'root',
-        'PASSWORD':""
+        'NAME': 'milksync_employeedb',
+        'HOST':'mysql-milksync.alwaysdata.net',
+        'USER':'milksync',
+        'PASSWORD':"Modcom2026"
     }
 }
 
